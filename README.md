@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/TheDivansh/Dev-Leetcode/tree/master/0002-add-two-numbers) |
 | [0012-integer-to-roman](https://github.com/TheDivansh/Dev-Leetcode/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/TheDivansh/Dev-Leetcode/tree/master/0013-roman-to-integer) |
+| [0048-rotate-image](https://github.com/TheDivansh/Dev-Leetcode/tree/master/0048-rotate-image) |
 | [0069-sqrtx](https://github.com/TheDivansh/Dev-Leetcode/tree/master/0069-sqrtx) |
 | [0227-basic-calculator-ii](https://github.com/TheDivansh/Dev-Leetcode/tree/master/0227-basic-calculator-ii) |
 | [0268-missing-number](https://github.com/TheDivansh/Dev-Leetcode/tree/master/0268-missing-number) |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/TheDivansh/Dev-Leetcode/tree/master/0027-remove-element) |
 | [0039-combination-sum](https://github.com/TheDivansh/Dev-Leetcode/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/TheDivansh/Dev-Leetcode/tree/master/0046-permutations) |
+| [0048-rotate-image](https://github.com/TheDivansh/Dev-Leetcode/tree/master/0048-rotate-image) |
 | [0136-single-number](https://github.com/TheDivansh/Dev-Leetcode/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/TheDivansh/Dev-Leetcode/tree/master/0268-missing-number) |
 | [0807-max-increase-to-keep-city-skyline](https://github.com/TheDivansh/Dev-Leetcode/tree/master/0807-max-increase-to-keep-city-skyline) |
@@ -236,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/TheDivansh/Dev-Leetcode/tree/master/0048-rotate-image) |
 | [0807-max-increase-to-keep-city-skyline](https://github.com/TheDivansh/Dev-Leetcode/tree/master/0807-max-increase-to-keep-city-skyline) |
 | [1254-number-of-closed-islands](https://github.com/TheDivansh/Dev-Leetcode/tree/master/1254-number-of-closed-islands) |
 | [1672-richest-customer-wealth](https://github.com/TheDivansh/Dev-Leetcode/tree/master/1672-richest-customer-wealth) |
