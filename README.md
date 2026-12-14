@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/TheDivansh/Dev-Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1672-richest-customer-wealth](https://github.com/TheDivansh/Dev-Leetcode/tree/master/1672-richest-customer-wealth) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/TheDivansh/Dev-Leetcode/tree/master/1752-check-if-array-is-sorted-and-rotated) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/TheDivansh/Dev-Leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/TheDivansh/Dev-Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2256-minimum-average-difference](https://github.com/TheDivansh/Dev-Leetcode/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/TheDivansh/Dev-Leetcode/tree/master/2295-replace-elements-in-an-array) |
@@ -169,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0338-counting-bits](https://github.com/TheDivansh/Dev-Leetcode/tree/master/0338-counting-bits) |
 | [0509-fibonacci-number](https://github.com/TheDivansh/Dev-Leetcode/tree/master/0509-fibonacci-number) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/TheDivansh/Dev-Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/TheDivansh/Dev-Leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3693-climbing-stairs-ii](https://github.com/TheDivansh/Dev-Leetcode/tree/master/3693-climbing-stairs-ii) |
 ## Memoization
 |  |
@@ -246,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0807-max-increase-to-keep-city-skyline](https://github.com/TheDivansh/Dev-Leetcode/tree/master/0807-max-increase-to-keep-city-skyline) |
 | [1254-number-of-closed-islands](https://github.com/TheDivansh/Dev-Leetcode/tree/master/1254-number-of-closed-islands) |
 | [1672-richest-customer-wealth](https://github.com/TheDivansh/Dev-Leetcode/tree/master/1672-richest-customer-wealth) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/TheDivansh/Dev-Leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/TheDivansh/Dev-Leetcode/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Graph Theory
 |  |
