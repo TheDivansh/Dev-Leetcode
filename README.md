@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/TheDivansh/Dev-Leetcode/tree/master/0069-sqrtx) |
 | [0227-basic-calculator-ii](https://github.com/TheDivansh/Dev-Leetcode/tree/master/0227-basic-calculator-ii) |
 | [0268-missing-number](https://github.com/TheDivansh/Dev-Leetcode/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/TheDivansh/Dev-Leetcode/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/TheDivansh/Dev-Leetcode/tree/master/0509-fibonacci-number) |
 | [1352-product-of-the-last-k-numbers](https://github.com/TheDivansh/Dev-Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1903-largest-odd-number-in-string](https://github.com/TheDivansh/Dev-Leetcode/tree/master/1903-largest-odd-number-in-string) |
@@ -301,4 +302,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/TheDivansh/Dev-Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/TheDivansh/Dev-Leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
